@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Nour 👋
 
-<!--
-**nourel807/nourel807** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Student (Informatique Appliquée)  
+💻 Currently working with Python, C, and C++  
+🔐 Interested in Cybersecurity  
+🎮 Exploring Game Development  
 
-Here are some ideas to get you started:
+## 🚀 Goals
+- Build strong programming foundations
+- Develop real-world projects
+- Become internship-ready
+- Keep improving every day
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+“Consistency beats talent.”

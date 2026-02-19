@@ -1,16 +1,19 @@
 # Hi, I'm Nour 👋
 
 🎓 Computer Science Student (Informatique Appliquée)  
-💻 Currently working with Python, C, and C++  
+📍 Morocco  
+💻 Python • C • C++  
 🔐 Interested in Cybersecurity  
 🎮 Exploring Game Development  
 
-## 🚀 Goals
-- Build strong programming foundations
-- Develop real-world projects
-- Become internship-ready
-- Keep improving every day
-
 ---
 
-“Consistency beats talent.”
+## 🚀 Current Focus
+- Strengthening problem-solving skills
+- Building practical coding projects
+- Learning system-level thinking
+
+## 📌 2026 Goals
+- Create 10+ solid projects
+- Secure a competitive internship
+- Master core CS fundamentals
